@@ -1,12 +1,12 @@
 {
-    "version": "0.1.18-nightly.20261222.6600",
+    "version": "0.1.18-nightly.20261222.6614",
     "description": "Nightly builds of a minimal web GUI for coding agents",
     "homepage": "https://t3.codes",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6600/T3-Code-0.1.18-nightly.20261222.6600-x64.exe#/dl.7z",
-            "hash": "sha512:d4879415ef46b30ee8b429e0e2fa925de33a9de894baf79b83e6a4380d0c38e01af2b521d300c76c20036f67e564963f029f21d046e93340f98f734b91bb138c"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/T3-Code-0.1.18-nightly.20261222.6614-x64.exe#/dl.7z",
+            "hash": "sha512:e336d91882effd6abbd373a58cedc4522d282dafcf3403356ecfdd915170e1e3b6c3b8c1d4ff26081bcf35bb6bdc460b68e8f367740f15faf21bf45a3f08a865"
         }
     },
     "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
